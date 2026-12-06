@@ -1,2 +1,3 @@
 # HomeLab
-Self-hoste homelab
+Self-hosted homelab
+
